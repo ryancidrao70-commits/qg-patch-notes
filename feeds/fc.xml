@@ -7,6 +7,36 @@
 <language>pt-br</language>
 <!--ITEMS-->
 <item>
+<title>Title Update 1.3.0 — EA SPORTS FC 27</title>
+<link>https://www.ea.com/games/ea-sports-fc/fc-27/news/fc27-title-update-v1-3-0</link>
+<guid isPermaLink="false">fc-tu-1.3.0</guid>
+<pubDate>Sun, 29 Nov 2026 18:15:03 +0000</pubDate>
+<description>Title Update 1.3.0: drible de jogadores altos melhorado, goleiros mais firmes no primeiro pau e menos pênaltis &quot;moles&quot;.
+
+🟢 Buffs
+• Jogadores altos: drible com analógico esquerdo, domínio e agilidade nos dribles melhores (PC, PS5, Xbox Series)
+• Goleiros: melhor posicionamento e reação em chutes no primeiro pau
+
+🔴 Nerfs
+• Flicks com analógico direito menos eficazes, ainda mais em sequência; menos velocidade logo após o chapéu
+• Jogadores baixos têm mais dificuldade de tirar no corpo adversários bem mais altos
+• Interceptação: alcance e reação menores para atributos defensivos baixos
+• Chutes de ângulo difícil com um pouco mais de erro e dispersão
+
+🟡 Ajustes
+• Arbitragem na área: menos pênaltis por encostões leves e tropeços após dividida limpa
+• Ombro a ombro por trás do driblador causa menos tropeço artificial
+• Bola solta: domínio falho libera a bola para o companheiro melhor posicionado
+• Carreira: mais fácil contratar em times de divisões inferiores; CPU pode acionar compra após empréstimo; coluna de salário nas renovações; pedidos de transferência de jogadores desativados temporariamente
+• The Grounds: Amps valem no Street 1v1, 2v2, 3v3 e Rush; nível de Arquétipo entra no matchmaking; tema de inverno
+• Ultimate Team: sem mudanças de balanceamento (novidades prometidas para a Temporada 3)
+
+🛠️ Correções importantes
+• UT: tela preta só com a interface ao entrar em partida
+• Carreira: ordem dos reservas não salvava; jovens sem propostas; salários irreais de promessas negociadas entre clubes da CPU
+• PC: jogo não salvava/abria com janela redimensionada</description>
+</item>
+<item>
 <title>Bot de patch notes ativado ✅</title>
 <link>https://github.com/ryancidrao70-commits/qg-patch-notes</link>
 <guid isPermaLink="false">fc-ativado</guid>

@@ -7,6 +7,18 @@
 <language>pt-br</language>
 <!--ITEMS-->
 <item>
+<title>Atualização 0.5.5h — Path of Exile 2</title>
+<link>https://www.pathofexile.com/forum/view-thread/4016665</link>
+<guid isPermaLink="false">poe2-0.5.5h</guid>
+<pubDate>Sun, 29 Nov 2026 18:15:03 +0000</pubDate>
+<description>Patch pequeno, só de correções.
+
+🛠️ Correções importantes
+• Atlas: corrigido bug que impedia avançar na missão do Delirium
+• Expedition: desbloqueios de receitas de Runeforging não se perdem mais ao migrar de Hardcore para Softcore ou de SSF para trade fora das ligas Runes of Aldur
+• Cinder Spider: salto volta a causar dano</description>
+</item>
+<item>
 <title>Bot de patch notes ativado ✅</title>
 <link>https://github.com/ryancidrao70-commits/qg-patch-notes</link>
 <guid isPermaLink="false">poe2-ativado</guid>

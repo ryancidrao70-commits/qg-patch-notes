@@ -7,6 +7,42 @@
 <language>pt-br</language>
 <!--ITEMS-->
 <item>
+<title>Patch 26.23 — League of Legends</title>
+<link>https://www.leagueoflegends.com/pt-br/news/game-updates/league-of-legends-patch-26-23-notes/</link>
+<guid isPermaLink="false">lol-26.23</guid>
+<pubDate>Sun, 29 Nov 2026 18:15:03 +0000</pubDate>
+<description>Patch com o mapa de inverno de volta, buffs para quem estava fraco na ranqueada e chat de voz em equipe (começando por NA/OCE).
+
+🟢 Buffs
+• Annie: Tibbers com vida 1150–3500 ⇒ 1275–4000 (+150% vida bônus), aura 8/12/16 ⇒ 10/15/20 e ataque 30/45/60 ⇒ 30/50/70
+• Azir: alcance de ataque 525 ⇒ 550 (não muda os soldados); W com razão 50% ⇒ 67%
+• Bard: dano do Q 80–240 (+80% PH) ⇒ 80–260 (+100% PH)
+• Ezreal: W +100% AD bônus ⇒ +115% e 90% PH ⇒ 100%; R 350/550/750 ⇒ 350/600/850 com razões maiores
+• Galio: escudo do W 7,5–13,5% ⇒ 8–20% da vida máx. (afeta o R)
+• Gnar: Q Mini +125% AD ⇒ +135%; Mega +140% ⇒ +150%
+• Mel: Q com mais dano e razão de PH; escudo do W 50–170 ⇒ 50–210 e retaliação 35–55 ⇒ 35–75
+• Vel&#x27;Koz: dano do R no nível 3 925 ⇒ 950 (correção de cálculo)
+• Vi: dano do E 10–90 ⇒ 10–110
+
+🔴 Nerfs
+• LeBlanc: razão de PH do Q 40% ⇒ 35%
+• Master Yi: Q +70% AD ⇒ +60% (mira a build de crítico)
+• Syndra: E custa 50 ⇒ 60 de mana; recarga 15 ⇒ 17–15 s
+
+🟡 Ajustes
+• K&#x27;Sante: W custa 45 de mana fixo, dano base 45–165 ⇒ 45–205, bônus por carga 10–80% ⇒ 10–75%
+• Voltaic Cyclosword (Firmamento): dano extra 9%/7% ⇒ 8%/6% da vida atual do alvo
+
+🆕 Novidades
+• Mapa de inverno de volta
+• Chat de voz em equipe (push-to-talk, tecla C) nas filas exceto Clássico, primeiro em NA e OCE
+• DJ Sona com música interativa atualizada
+• Downloads de replay: 10 por hora ⇒ 50 por dia
+
+🛠️ Correções importantes
+• Illaoi: W com escudo de feitiço ativo corrigido</description>
+</item>
+<item>
 <title>Bot de patch notes ativado ✅</title>
 <link>https://github.com/ryancidrao70-commits/qg-patch-notes</link>
 <guid isPermaLink="false">lol-ativado</guid>

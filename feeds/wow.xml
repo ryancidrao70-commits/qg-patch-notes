@@ -7,6 +7,55 @@
 <language>pt-br</language>
 <!--ITEMS-->
 <item>
+<title>Hotfixes 25/11 — WoW: Forever</title>
+<link>https://news.blizzard.com/en-gb/article/24315281/wow-forever-hotfixes-november-25-2026</link>
+<guid isPermaLink="false">wow-2026-11-25-forever</guid>
+<pubDate>Sun, 29 Nov 2026 18:15:03 +0000</pubDate>
+<description>Hotfix de 25/11 com rework do Druida Equilíbrio e Vale Alterac focado em objetivos.
+
+🟢 Buffs
+• Druida Equilíbrio: Starlight Wrath (antigo Improved Wrath) reduz a conjuração do Starfire em 0,1–0,5 s
+• Druida Equilíbrio: Moon and Stars (antigo Improved Moonfire) dá 50/100% de chance de o Starfire não perder tempo de conjuração ao levar dano
+• Druida Equilíbrio: Eclipse também dá +7/13/20% de crítico no Wrath o tempo todo
+• Druida Equilíbrio: Forma de Moonkin +10% de dano Arcano e de Natureza
+• Paladino Sagrado: Oath of Light passa a durar 60 min
+• Legado: Reinforce reduz a perda de durabilidade em 8–40%
+
+🔴 Nerfs
+• Druida Equilíbrio: Improved Starfire cai de 5 para 2 pontos (8/15%); quem tinha 3+ pontos tem os talentos resetados
+
+🟡 Ajustes
+• Druida Equilíbrio: Moonfury substituído por Dreamstate (20–100% do efeito do Innervate ao usá-lo em outro alvo)
+• Caçador Domínio das Feras: Hawks atacam o alvo atual e podem ser dispensados
+• Ladino: venenos e Blinding Powder temporariamente vinculados ao pegar
+• Vale Alterac: menos honra/reputação por matar o General, mais por torres, cemitérios, minas e tenentes; bônus de partida longa 60 ⇒ 20 min; Generais e Warmasters/Marshals mais fortes
+
+🆕 Novidades
+• Paladinos e Bruxos ganham Journeyman Riding ao concluir as missões de montaria de classe (quem já concluiu pega com o NPC da missão)
+
+🛠️ Correções importantes
+• Druida: Hurricane volta a acertar o último golpe; Genesis afeta Hurricane e Tranquility
+• Caçador e Bruxo: pets estavam com 0% de crítico corpo a corpo
+• Paladino: Exorcism volta a critar
+• Xamã: Chain Lightning consome Clearcasting corretamente
+• Templo de Atal&#x27;Hakkar: Avatar de Hakkar volta a aparecer</description>
+</item>
+<item>
+<title>Hotfixes 24/11 — World of Warcraft</title>
+<link>https://news.blizzard.com/en-us/article/24307310/hotfixes-november-24-2026</link>
+<guid isPermaLink="false">wow-2026-11-24-retail</guid>
+<pubDate>Sun, 29 Nov 2026 18:15:03 +0000</pubDate>
+<description>Hotfix de 24/11 que aumenta o drop de Ascendant Venomstones conforme a dificuldade do conteúdo.
+
+🟡 Ajustes
+• Chefes de raide Mítico: 4 Venomstones
+• Chefes de raide Heroico: 2
+• Mítica+ nível 10: 1 / nível 14: 2 / nível 18: 3
+• Delves (Bountiful Coffer nível 11): 1
+• Nightmare Prey Equipment Caches: 1
+• A Blizzard promete um artigo com mais detalhes em breve</description>
+</item>
+<item>
 <title>Bot de patch notes ativado ✅</title>
 <link>https://github.com/ryancidrao70-commits/qg-patch-notes</link>
 <guid isPermaLink="false">wow-ativado</guid>
