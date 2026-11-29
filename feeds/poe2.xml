@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0">
+<channel>
+<title>Patch notes Path of Exile 2 — QG da Resenha</title>
+<link>https://github.com/ryancidrao70-commits/qg-patch-notes</link>
+<description>Resumos em português dos patches de Path of Exile 2</description>
+<language>pt-br</language>
+<!--ITEMS-->
+<item>
+<title>Bot de patch notes ativado ✅</title>
+<link>https://github.com/ryancidrao70-commits/qg-patch-notes</link>
+<guid isPermaLink="false">poe2-ativado</guid>
+<pubDate>Sun, 29 Nov 2026 17:51:03 +0000</pubDate>
+<description>A partir de agora, sempre que sair patch novo deste jogo, o resumo em português (buffs, nerfs e principais mudanças) aparece aqui automaticamente.</description>
+</item>
+</channel>
+</rss>
