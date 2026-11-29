@@ -4,7 +4,7 @@
 Uso:
   python3 scripts/add_item.py <jogo> <id_unico> <titulo> <link> <arquivo_resumo.md>
 
-<jogo>: lol | wow | poe2 | wardogs | fc
+<jogo>: lol | wow | poe2 | wardogs | fc | futebol
 <id_unico>: identificador estável do patch (ex.: lol-26.24, wow-hotfix-2026-11-27)
 O resumo vai como texto (Markdown simples) na descrição do item.
 Sai com código 3 se o id já existir (nada é alterado).
@@ -19,6 +19,7 @@ GAMES = {
     "poe2": "Path of Exile 2",
     "wardogs": "WARDOGS",
     "fc": "EA SPORTS FC",
+    "futebol": "Futebol",
 }
 MAX_ITEMS = 30
 
@@ -32,9 +33,9 @@ def empty_feed(game):
     return (
         '<?xml version="1.0" encoding="UTF-8"?>\n'
         '<rss version="2.0">\n<channel>\n'
-        f"<title>Patch notes {name} — QG da Resenha</title>\n"
+        f"<title>{'Placares e notícias de futebol' if game == 'futebol' else 'Patch notes ' + name} — QG da Resenha</title>\n"
         "<link>https://github.com/ryancidrao70-commits/qg-patch-notes</link>\n"
-        f"<description>Resumos em português dos patches de {name}</description>\n"
+        f"<description>{'Placares e notícias importantes dos principais times' if game == 'futebol' else 'Resumos em português dos patches de ' + name}</description>\n"
         "<language>pt-br</language>\n"
         "<!--ITEMS-->\n"
         "</channel>\n</rss>\n"

@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0">
+<channel>
+<title>Placares e notícias de futebol — QG da Resenha</title>
+<link>https://github.com/ryancidrao70-commits/qg-patch-notes</link>
+<description>Placares e notícias importantes dos principais times</description>
+<language>pt-br</language>
+<!--ITEMS-->
+<item>
+<title>Futebol ativado ⚽</title>
+<link>https://github.com/ryancidrao70-commits/qg-patch-notes</link>
+<guid isPermaLink="false">futebol-ativado</guid>
+<pubDate>Sun, 29 Nov 2026 18:15:34 +0000</pubDate>
+<description>Canal de futebol ativado: placares finais e notícias muito importantes de Real Madrid, Barcelona, Manchester City, Manchester United, Liverpool, Arsenal, Corinthians, Palmeiras, Flamengo, Santos e São Paulo aparecem aqui automaticamente.</description>
+</item>
+</channel>
+</rss>
