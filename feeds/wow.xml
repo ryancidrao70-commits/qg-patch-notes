@@ -7,6 +7,27 @@
 <language>pt-br</language>
 <!--ITEMS-->
 <item>
+<title>Atualização 12.1.7 (Echoes of the Worldcore) — World of Warcraft</title>
+<link>https://worldofwarcraft.blizzard.com/en-us/news/24317868/midnight-echoes-of-the-worldcore-content-update-notes</link>
+<guid isPermaLink="false">wow-12.1.7</guid>
+<pubDate>Mon, 30 Nov 2026 22:20:24 +0000</pubDate>
+<description>Atualização de conteúdo com nova campanha, o modo Talebound e evento de Timewalking. Sem mudanças de classe.
+🆕 Novidades
+• Campanha &quot;The Return to Dornogal&quot;: o Coreway de Dornogal foi danificado depois que Xal&#x27;atath rompeu o Worldcore
+• Talebound: novo modo PvE estilo RPG de ação, com moedas Bound Silver e Ducats (trocados em Quillgrave) e loja de cosméticos
+• Lorewalking: novas missões com Li Li Stormstout (Ventobravo, Orgrimmar ou Luaprata), nível 10+, histórias de Jaina, Thrall, Titãs e Tyr
+• Evento Turbulent Timeways (8 semanas): cada Timewalking dá +5% de bônus acumulável; após 4 vira &quot;Mastery of Timeways&quot; (+30% de XP). Conquista dá a montaria Markeet of the Infinite
+• Baú Heroico por tempo limitado com o Arquimago Aethas Sunreaver em Luaprata e novas decorações de Housing nos vendedores de Timewalking
+🟡 Ajustes
+• Omnium Folio: +2 Motes of Omnial Inquiry e duas runas novas (Rune of Empowerment e Rune of Critical Mass)
+• Profissões: Patron Orders com receitas de cooldown não ativam mais o cooldown
+• Herborismo e Mineração de Midnight: mais Deftness em Bountiful Harvests e Plentiful Ores
+• Interface: opção no Edit Mode para clicar através do Personal Resource Display
+🛠️ Correções importantes
+• Wormhole Generator: Quel&#x27;Thalas volta a teleportar para Coiled Isle
+• Housing: decorações não giram mais ao converter formato de rotação</description>
+</item>
+<item>
 <title>Hotfixes 25/11 — WoW: Forever</title>
 <link>https://news.blizzard.com/en-gb/article/24315281/wow-forever-hotfixes-november-25-2026</link>
 <guid isPermaLink="false">wow-2026-11-25-forever</guid>
