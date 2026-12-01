@@ -7,6 +7,43 @@
 <language>pt-br</language>
 <!--ITEMS-->
 <item>
+<title>Patch 0.32 — WARDOGS</title>
+<link>https://store.steampowered.com/news/app/1867240/view/679641571029681749</link>
+<guid isPermaLink="false">wardogs-0.32</guid>
+<pubDate>Tue, 01 Dec 2026 22:21:14 +0000</pubDate>
+<description>Patch pequeno com manutenção em 25/11 (10h–12h UTC), focado em correções e melhorias.
+
+🟡 Ajustes
+• Sabatulo: carregamento do mapa mais rápido
+• Navegador de servidores: indicador de bônus de Community Server mais destacado
+• CQ-2X Prism Combat Scope: retícula redesenhada
+
+🛠️ Correções importantes
+• Gold Exchange: preço não atualizava para quem já estava logado durante a mudança de cotação</description>
+</item>
+<item>
+<title>Patch 0.31 (Preços) — WARDOGS</title>
+<link>https://steamcommunity.com/app/1867240/announcements/</link>
+<guid isPermaLink="false">wardogs-0.31</guid>
+<pubDate>Tue, 01 Dec 2026 22:21:14 +0000</pubDate>
+<description>Patch rápido de preços: equipamento mais barato e tanques liberados mais cedo, enquanto o balanceamento maior não chega.
+
+🟢 Buffs
+• Munição .50 Cal: $250 ⇒ $200 (Wolf-110 fica mais barata de manter)
+• M249 SAW: $3.200 ⇒ $2.800
+• PKM: $4.100 ⇒ $3.600 (mudanças maiores nas LMGs, como Suppression Assists, vêm depois)
+• Verba: $800 ⇒ $600 (errar custa menos)
+• Bandage: $200 ⇒ $180
+• Individual First Aid Kit: $800 ⇒ $750
+• Molotov Cocktail: $340 ⇒ $240
+
+🟡 Ajustes
+• T-72B3: desbloqueio no nível 35 ⇒ 27
+• SPH-2: nível 40 ⇒ 32
+• Flakpanzer Gepard: nível 45 ⇒ 35
+• L2A6: nível 50 ⇒ 45</description>
+</item>
+<item>
 <title>Bot de patch notes ativado ✅</title>
 <link>https://github.com/ryancidrao70-commits/qg-patch-notes</link>
 <guid isPermaLink="false">wardogs-ativado</guid>
