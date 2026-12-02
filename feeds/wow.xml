@@ -7,6 +7,36 @@
 <language>pt-br</language>
 <!--ITEMS-->
 <item>
+<title>Hotfixes 01/12 — WoW: Forever</title>
+<link>https://worldofwarcraft.blizzard.com/news/24315281</link>
+<guid isPermaLink="false">wow-2026-12-01-forever</guid>
+<pubDate>Wed, 02 Dec 2026 22:21:32 +0000</pubDate>
+<description>Hotfixes de 1º de dezembro no WoW: Forever deixam o leveling mais resistente, endurecem os inimigos e corrigem vários talentos.
+🟢 Buffs
+• Geral: cada ponto de Stamina acima de 20 dá 15 de vida (antes 10)
+• Geral: cura de ataduras, comidas e poções de cura +25%; mana de bebidas +25%
+• Sacerdote Sombra: Shadow Focus agora aumenta a chance de Mana Burn acertar
+• PvP: as mesmas mudanças de Stamina, cura e mana também valem no PvP
+🔴 Nerfs
+• Mago (PvP): Frigid Power agora é efeito Mágico e pode ser dissipado
+• Morto-vivo: Touch of the Grave não ativa mais com controle quebrável ou enraizamento (ex.: Frost Nova)
+🟡 Ajustes
+• Masmorras nível 50+: inimigos causam 10% a mais de dano
+• Mundo aberto: inimigos causam 20% a mais de dano
+• Mago Gelo: Fingers of Frost rola uma vez por onda de Blizzard, não por alvo atingido
+• Ladino: Sap não aumenta mais a perícia com arma
+• Itens: Magician&#x27;s Cord liberado para sacerdotes e bruxos; Don Rodrigo&#x27;s Band sem restrição de classe e só um dos anéis Don Julio/Don Rodrigo pode ser equipado
+• Culinária: Pincer Bites e Skywall Souffle usam Mild Spices; Skywall Souffle pede só 1 Small Egg
+🛠️ Correções importantes
+• Druida: Demoralizing Roar marca os alvos; Feral Charge (Cat) não quebra mais o Prowl
+• Mago Arcano/Fogo: Frostfire Bolt, Clearcasting e Pyroblast (Heating Up) corrigidos
+• Xamã: Windfury Totem volta a dar o bônus de poder de ataque
+• Bruxo: correções em Succubus/Incubus, Wrack, Demonic Sacrifice e Bane of Havoc
+• Sacerdote: Soulstone funciona com Spirit of Redemption
+• Masmorras: chefes de Dire Maul, Scholomance e Stratholme voltam a reaparecer; portas e baú de Stratholme corrigidos
+Lista completa no link.</description>
+</item>
+<item>
 <title>Atualização 12.1.7 (Echoes of the Worldcore) — World of Warcraft</title>
 <link>https://worldofwarcraft.blizzard.com/en-us/news/24317868/midnight-echoes-of-the-worldcore-content-update-notes</link>
 <guid isPermaLink="false">wow-12.1.7</guid>
