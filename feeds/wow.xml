@@ -7,6 +7,24 @@
 <language>pt-br</language>
 <!--ITEMS-->
 <item>
+<title>Hotfixes 04/12 — WoW: Forever</title>
+<link>https://worldofwarcraft.blizzard.com/news/24315281</link>
+<guid isPermaLink="false">wow-2026-12-04-forever</guid>
+<pubDate>Sun, 06 Dec 2026 22:15:03 +0000</pubDate>
+<description>Hotfixes de 4 de dezembro no WoW: Forever, com nerf geral de dano dos Caçadores (inclusive burst no PvP).
+🔴 Nerfs
+• Caçador: Arcane Shot com ~30% menos dano em todos os ranks
+• Caçador: Hunter&#x27;s Mark dá 90 de Poder de Ataque à Distância no rank máximo (era 143)
+• Caçador: Trueshot Aura dá 90 de Poder de Ataque à Distância no rank máximo (era 100)
+• Caçador: Lone Wolf aumenta o dano sem pet em 15% (era 20%)
+• Caçador: Volley agora tem recarga de 30 s
+• Caçador: Strider Kick passa a dividir recarga com Aimed Shot e Multi-Shot
+• Caçador: Summon Hawk com ~25% menos dano (corrige aumento não intencional de um fix anterior)
+🛠️ Correções importantes
+• Blackmaw Hold: o Purge do Elder Bloodmane não remove mais buffs dos jogadores
+• Missões: Reginald Windsor fica imune a Sap e efeitos parecidos em &quot;The Great Masquerade&quot;</description>
+</item>
+<item>
 <title>Hotfixes 04/12 — World of Warcraft</title>
 <link>https://eu.forums.blizzard.com/en/wow/t/world-of-warcraft-midnight-hotfixes-4-december/647742/1</link>
 <guid isPermaLink="false">wow-2026-12-04-retail</guid>
