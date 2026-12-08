@@ -7,6 +7,42 @@
 <language>pt-br</language>
 <!--ITEMS-->
 <item>
+<title>Atualização 1.0.0 (lançamento completo) — Path of Exile 2</title>
+<link>https://pathofexile2.com/news/683</link>
+<guid isPermaLink="false">poe2-1.0.0</guid>
+<pubDate>Tue, 08 Dec 2026 22:23:50 +0000</pubDate>
+<description>Lançamento completo (1.0): Atos 5 e 6, Duelista e Sombra, liga Conquerors of Wraeclast e reformulação de crítico.
+🟢 Buffs
+• Lightning Arrow: velocidade de ataque 90% ⇒ 100% da base
+• Stormcaller Arrow: velocidade 80% ⇒ 90%; raio 109-281% ⇒ 110-367%
+• Gas Arrow: explosão 147-281% ⇒ 307-876%; nuvem 115-218% ⇒ 273-779%
+• Gas Grenade: explosão 218-612% ⇒ 261-735%; até 6 cargas (eram 3)
+• Skeletal Brute: recarga 8 s ⇒ 3 s e +20% de dano
+• Flame Breath: recarga 10 s ⇒ 6 s
+• Invoker: ...and I Shall Rage 40% ⇒ 50% mais dano elemental
+• Pathfinder: Running Assault 30% ⇒ 40% menos penalidade de movimento
+🔴 Nerfs
+• Ice Shot: estilhaços fixos em 7 projéteis (eram 8-11)
+• Snipe: explosões 764-3067% ⇒ 484-2337% e sem bônus contra Únicos
+• Witch Hunter: limite da barreira de Sorcery Ward 32.000 ⇒ 5.000
+• Spirit Walker: Primal Bounty 30-68% ⇒ 20-25% de vel. de projétil
+• Infernalist: Beidat&#x27;s Gaze/Hand/Will reservam 33% da Vida (era 25%)
+🟡 Ajustes
+• Headhunter: Força e Destreza 20-40 ⇒ 10-20
+• Aerisvane&#x27;s Wings: Armadura/Evasão 50-70% ⇒ 80-120%; vel. de ataque 5-10% ⇒ 8-14%
+• Irongrasp: +20-30 ⇒ +100 de Força
+• Foxshade: vel. de movimento com Vida cheia 10% ⇒ 20%
+• Rondel of Fragility: bônus reduzidos (vel. 15-30% ⇒ 10%)
+🆕 Novidades
+• Atos 5 e 6 (fim dos Interlúdios), 18 chefes únicos novos
+• Duelista (Knight, Master at Arms) e Sombra (Assassin, Infiltrator)
+• Liga Conquerors of Wraeclast: cercos a castelos com exército do Varric
+• Crítico: quase toda chance de crítico saiu da árvore; árvore com reembolso grátis
+🛠️ Correções importantes
+• /reclaimjewels devolve joias perdidas com a mudança dos encaixes
+Lista completa no link.</description>
+</item>
+<item>
 <title>Atualização 0.5.5h — Path of Exile 2</title>
 <link>https://www.pathofexile.com/forum/view-thread/4016665</link>
 <guid isPermaLink="false">poe2-0.5.5h</guid>

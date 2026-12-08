@@ -7,6 +7,40 @@
 <language>pt-br</language>
 <!--ITEMS-->
 <item>
+<title>Hotfixes 07/12 — World of Warcraft</title>
+<link>https://us.forums.blizzard.com/en/wow/t/world-of-warcraft-midnight-hotfixes-december-7/2437078/19</link>
+<guid isPermaLink="false">wow-2026-12-07-retail</guid>
+<pubDate>Tue, 08 Dec 2026 22:23:50 +0000</pubDate>
+<description>Hotfixes de correção, sem mudanças de números em classes.
+🟡 Ajustes
+• Caçador: quem tem o talento Animal Companion agora ganha o espaço extra de pet no Estábulo
+• Talebound: GamePadEnabled ativado por padrão
+🛠️ Correções importantes
+• The Venomous Abyss (Ula&#x27;tek): no Mítico, Blightscale Spawn da Fase 2 volta a poder ser pego após remover Hardened (com a manutenção semanal)
+• Omnium Folio: Rune of Unleashed Fire volta a ativar em alvos já atingidos por Rune of Lingering; procs falhos em alvos inválidos não reduzem mais a frequência da runa
+• Itens: Vantus Runes podem ser reaplicadas após perder o bônus; textura da montaria Primeval Skyfriend corrigida
+• Lorewalking (Jaina: Tides of War): de novo é possível falar com Vereesa em &quot;Bombing of Theramore&quot;
+• Talebound: algumas poções de XP não exigem mais outra poção
+• Interface: erro visual com Multisampling Anti-Aliasing + DirectX 11 corrigido
+• Personagem: digitar &quot;lol&quot; não faz mais o personagem socar o ar</description>
+</item>
+<item>
+<title>Hotfixes 07/12 — WoW: Forever</title>
+<link>https://us.forums.blizzard.com/en/wow/t/wow-forever-hotfixes-december-7-2026/2403040</link>
+<guid isPermaLink="false">wow-2026-12-07-forever</guid>
+<pubDate>Tue, 08 Dec 2026 22:23:50 +0000</pubDate>
+<description>Hotfixes de 7/12 no WoW: Forever: os ajustes de classe de 4–7/12 entraram no ar (já postados aqui) e vieram correções de masmorra, itens e missões.
+🟡 Ajustes
+• Classes: talentos de Sacerdote e Caçador do início do desenvolvimento estavam acessíveis; foram removidos e os pontos, devolvidos
+• Masmorras: recompensas Vinculadas ao Coletar só vão para quem estava presente na morte do chefe (inclui o baú do Tributo de Dire Maul)
+• Itens: Potions of Demon Slaying e Beast Slaying agora dão Poder de Ataque à Distância contra Demônios e Feras
+• Itens: Whitemane&#x27;s Chapeau reduz o tempo de conjuração do Revive do Druida
+🛠️ Correções importantes
+• Itens: expertise de alguns itens (ex.: conjunto Deathbone de 5 peças) aparece corretamente; Draconic Infused Emblem não ativa mais com transferências de 0 de dano do Soul Link
+• Alfaiataria: Pattern: Cenarion Herb Bag volta ao vendedor Mishta
+• Missões: Black Dragonflight Molt cai para todo o grupo no Frenzied Black Drake (&quot;A Taste of Flame&quot;); &quot;Badlands Reagent Run&quot; mostra mais locais e há mais urubus na zona</description>
+</item>
+<item>
 <title>Ajustes de classe 04–07/12 — WoW: Forever</title>
 <link>https://us.forums.blizzard.com/en/wow/t/class-tuning-incoming-%E2%80%93-december-4-7/2438971</link>
 <guid isPermaLink="false">wow-2026-12-04-forever-tuning</guid>
