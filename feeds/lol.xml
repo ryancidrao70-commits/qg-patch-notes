@@ -7,6 +7,44 @@
 <language>pt-br</language>
 <!--ITEMS-->
 <item>
+<title>Patch 26.24 — League of Legends</title>
+<link>https://www.leagueoflegends.com/en-gb/news/game-updates/league-of-legends-patch-26-24-notes/</link>
+<guid isPermaLink="false">lol-26.24</guid>
+<pubDate>Wed, 09 Dec 2026 22:20:58 +0000</pubDate>
+<description>Último patch de 2026: buffs na Vayne, balanceamento do Mayhem e fim da temporada ranqueada.
+🟢 Buffs
+• Vayne: dano bônus do Q 75–115% AD ⇒ 85–125% AD
+• Akshan: dano do E 8–40 ⇒ 12–48; R agora aplica efeitos on-hit (30%)
+• Kennen: vel. de ataque do E 50–90% ⇒ 50–110% (4s ⇒ 5s); dano do R 40/80/120 ⇒ 50/85/120
+• Ivern: Q 70% ⇒ 80% AP; W 20–50 (+20% AP) ⇒ 20–60 (+30% AP)
+• Neeko: raiz mínima do E +0,2s; W ganha +30% AD bônus
+• Nocturne: AD, armadura e RM por nível aumentados
+• Rumble: R 10% ⇒ 12% AP por tick
+• Ryze: Q 55% ⇒ 60% AP; E 50% ⇒ 60% AP
+• Ziggs: dano do W 70–210 ⇒ 70–250
+🔴 Nerfs
+• Briar: Q 80% ⇒ 60% AD bônus; dano do E reduzido
+• Darius: sangramento 30% ⇒ 25% AD bônus por acúmulo
+• Ekko: mana e regen de vida base menores
+• Kai&#x27;Sa: Q 40–100 (+20% AP) ⇒ 35–95 (+15% AP)
+• Leona: armadura base 43 ⇒ 38
+• Wukong: clone do W 40–60% ⇒ 35–55%; recarga do R 130/110/90 ⇒ 130/120/110
+• Xayah: AD por nível 3,5 ⇒ 3
+🟡 Ajustes
+• Shaco: menos AP no passivo e no W, passivo ganha +10% AD bônus
+• Ivern: escudo do E 75–235 (+50% AP) ⇒ 75–215 (+60% AP)
+• Ziggs: mana base 480 ⇒ 420, mas +40 por nível (era 23,5)
+• Iceborn Gauntlet: aceleração 15 ⇒ 20
+• Mayhem (ARAM): Ultra Hydra e Take &#x27;em Down nerfados; Sundered Sky e Hands Off melhorados; Surge Field reformulado
+🆕 Novidades
+• Temporada 3 ranqueada termina em 06/01/2027
+• Skins: Santa Yorick, Snow Day Volibear, Victorious Riven, Winter Wonder Nami
+🛠️ Correções importantes
+• Aatrox não usa mais o Q enraizado; Fizz Q aplica vampirismo mágico
+• Aftershock e Glacial Augment não recarregam após reviver
+Lista completa no link.</description>
+</item>
+<item>
 <title>Patch 26.23 — League of Legends</title>
 <link>https://www.leagueoflegends.com/pt-br/news/game-updates/league-of-legends-patch-26-23-notes/</link>
 <guid isPermaLink="false">lol-26.23</guid>

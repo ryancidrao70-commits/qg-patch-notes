@@ -7,6 +7,50 @@
 <language>pt-br</language>
 <!--ITEMS-->
 <item>
+<title>Hotfixes 08/12 — WoW: Forever</title>
+<link>https://news.blizzard.com/en-us/article/24315281/wow-forever-hotfixes-december-8-2026</link>
+<guid isPermaLink="false">wow-2026-12-08-forever</guid>
+<pubDate>Wed, 09 Dec 2026 22:20:58 +0000</pubDate>
+<description>Hotfixes de 08/12 com reforço nos pets de Caçador e Bruxo e mudanças nas Writs de profissão.
+🟢 Buffs
+• Caçador (pets): vida base e escalonamento de vida +25%; Mend Pet cura +25%
+• Bruxo (pets): vida base e escalonamento de vida +25%; Health Funnel cura +25%
+• Itens: Healthstone, Arcanum menor de Constituição (+50%), Ankh of Life, Recombobulators, talismãs e outros consumíveis de cura/absorção +25%
+🔴 Nerfs
+• Caçador e Bruxo (pets): dano de ataque automático −20%
+• Caçador: pets não ganham mais acerto demais (agora usam o acerto à distância do Caçador)
+• Morto-vivo: Touch of the Grave causa 4% da vida máx. (era 5%)
+🟡 Ajustes
+• Profissões: Craftsman&#x27;s Writs viram missões únicas; reputação 75/125/200 ⇒ 175/225/300 e mais ouro; Expert exige nível 20 e Artisan nível 35
+• Profissões: writs e Waylaid Crates um pouco mais comuns; destino marcado no mapa
+🆕 Novidades
+• Missões únicas &quot;You&#x27;re Hired!&quot; e &quot;Special Deliveries&quot; (Dokimi e Marcy Baker), com até 4000 de reputação e Merchant&#x27;s Favor
+🛠️ Correções importantes
+• Paladino e Bruxo: corrigido não aprender Montaria Aprendiz ao ganhar a montaria de classe do nível 40
+• Encantamento Revelation não é mais consumido pelo primeiro Holy Shock / Light&#x27;s Vigil
+• Bônus de Iceblade Hacker, Warblade of Caer Darrow, Dreadfrost Saber e Defias Enforcer&#x27;s Garb não ativam mais em ataques sem dano
+• Summon Hawk: dano que estava reduzido demais corrigido</description>
+</item>
+<item>
+<title>Hotfixes 08/12 — World of Warcraft</title>
+<link>https://news.blizzard.com/en-us/article/24315749/hotfixes-december-8-2026</link>
+<guid isPermaLink="false">wow-2026-12-08-retail</guid>
+<pubDate>Wed, 09 Dec 2026 22:20:58 +0000</pubDate>
+<description>Hotfixes de 08/12 focados em Talebound, Omnium Folio e na Nighthold.
+🛠️ Correções importantes
+• The Nighthold (Gul&#x27;dan): The Demon Within não falha mais em lançar Will of the Demon Within, que travava o encontro
+• Omnium Folio: Rune of Critical Mass não puxa mais inimigos para combate quando Rune of Unleashed Fire ativa em outro alvo
+• Omnium Folio: DPS agora recebem tantos procs quanto tanques e healers
+• Talebound: portais no fim de um conto não repetem mais o conto nem somem
+• Talebound (Darkhaven): Konrad von Sonnesheim puxa o jogador de volta à batalha se ficar preso atrás da Phalanx
+• Talebound (Greywake&#x27;s Expedition): Zzyg&#x27;th não fica mais inatacável após os Santuários Naga
+• Talebound (Grove of the Night Court): Fear of Heights acende as penas para todo o grupo
+🟡 Ajustes
+• Biblioteca de Quillgrave: livros mostram visuais conforme as histórias coletadas em cada conto
+• Tutorial do Arcanista: não precisa mais desbloquear &quot;Alkahest&quot; para pegar a poção
+• Moradia: Runed Night Fae Font e Valdrakken Walkway Arch ganharam subcategorias</description>
+</item>
+<item>
 <title>Hotfixes 07/12 — World of Warcraft</title>
 <link>https://us.forums.blizzard.com/en/wow/t/world-of-warcraft-midnight-hotfixes-december-7/2437078/19</link>
 <guid isPermaLink="false">wow-2026-12-07-retail</guid>
