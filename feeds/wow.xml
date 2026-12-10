@@ -7,6 +7,55 @@
 <language>pt-br</language>
 <!--ITEMS-->
 <item>
+<title>Hotfixes 09/12 — WoW: Forever</title>
+<link>https://news.blizzard.com/en-us/article/24315281/wow-forever-hotfixes-december-9-2026</link>
+<guid isPermaLink="false">wow-2026-12-09-forever</guid>
+<pubDate>Thu, 10 Dec 2026 22:20:24 +0000</pubDate>
+<description>Hotfixes de 09/12: buffs de capital mudam de lugar e correções em Stratholme e missões.
+
+🟢 Buffs
+• Encantamento: Enchant Bracer - Lesser Deflection e Enchant Necklace - Deflection +2 ⇒ +5 de Defesa
+
+🟡 Ajustes
+• Warchief&#x27;s Blessing, Might of Stormwind e Rallying Cry of the Dragonslayer: agora valem em todas as capitais (Orgrimmar, Undercity, Thunder Bluff, Stormwind, Ironforge, Darnassus)
+• Warchief&#x27;s Blessing e Might of Stormwind: não valem mais em Durotar, The Barrens, Elwynn Forest, Westfall e Redridge Mountains (para não trivializar o leveling)
+• Searing Gorge: tempo de loot do Twilight Artifact (&quot;Release Them&quot;) bem menor; respawn do Magregan Deepshadow ajustado (&quot;Amulet of Secrets&quot;)
+
+🆕 Novidades
+• Darkmoon Faire Decks agora funcionam
+
+🛠️ Correções importantes
+• Stratholme: Premium Grimm Tobacco sempre invoca Ezra Grimm; Grand Crusader Dathrohan sempre se transforma a 40% de vida
+• &quot;The Man in the Iron Chains&quot;: pode ser entregue a Mason Connery na entrada da Alcaz Prison
+• &quot;The Bloody Missive&quot;: pode ser comprada com Bartender Lillian (Theramore Inn) se perdida
+• &quot;Wet Job&quot;: Carved Figurine interagível com gamepad</description>
+</item>
+<item>
+<title>Hotfixes 09/12 — World of Warcraft</title>
+<link>https://news.blizzard.com/en-us/article/24315749/hotfixes-december-9-2026</link>
+<guid isPermaLink="false">wow-2026-12-09-retail</guid>
+<pubDate>Thu, 10 Dec 2026 22:20:24 +0000</pubDate>
+<description>Hotfixes de 09/12 com o primeiro ajuste de dificuldade do Talebound, uma semana após o lançamento.
+
+🟢 Buffs
+• Talebound (Red Hollow e todos os Tales no Normal): vida dos inimigos -20%, dano de magias e de ataques automáticos dos inimigos -33%
+• Talebound, classes: duração do stagger contra inimigos normais 0,75s ⇒ 1s
+• Witch: aranha grande do Winter Spiders +20% de dano; Stars do Feline Communions +15%
+• Slayer: Shrapnel Round +10%; Minefield +12,5%; Explosive Shot +10% / +7,5% / +5% nos níveis 1, 2 e 3 de empower
+• Inquisitor: dano periódico do Condemn +30%
+• Tales of Valor: obtidos 50% mais rápido
+
+🟡 Ajustes
+• Talebound: com 3 opções de poder, pelo menos uma é de Scribe se ainda houver talentos de Scribe; com a classe toda liberada, sempre 3 opções
+
+🛠️ Correções importantes
+• Omnium Folio: missão &quot;Seeking Knowledge: Memories and Tales&quot; não trava mais por exigir exatamente 40 Imprinted Tales
+• Talebound: corrigido loop ao sair dos limites do mapa
+• Darkhaven: Konrad von Sonnesheim não pode mais ser puxado de fora da catedral
+
+A Blizzard avisa que mais ajustes de chefes e buffs de poder do Talebound vêm nos próximos dias.</description>
+</item>
+<item>
 <title>Hotfixes 08/12 — WoW: Forever</title>
 <link>https://news.blizzard.com/en-us/article/24315281/wow-forever-hotfixes-december-8-2026</link>
 <guid isPermaLink="false">wow-2026-12-08-forever</guid>

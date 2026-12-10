@@ -7,6 +7,36 @@
 <language>pt-br</language>
 <!--ITEMS-->
 <item>
+<title>Patch 0.3.3 — WARDOGS</title>
+<link>https://store.steampowered.com/news/app/1867240/view/688650672310059046</link>
+<guid isPermaLink="false">wardogs-0.33</guid>
+<pubDate>Thu, 10 Dec 2026 22:20:24 +0000</pubDate>
+<description>Minor patch com DMRs de volta aos valores da Season 1, tanques imunes a granadas e servidores para novatos (manutenção 10/12, 10h–12h UTC).
+
+🟢 Buffs
+• DMRs: dano volta aos valores da Season 1
+• Evo-3 Ultra: recuo base menor
+• Bipés (SKS, SVD, M14, Pro Tilt/RFB, M249, Evo-3 Ultra): reduzem mais o recuo vertical e horizontal quando apoiados
+• Z20 Lakota (Miniguns): $15.000 ⇒ $12.000
+• Alvos marcados que morrem na Hot Zone: +25% de XP
+• Desbloqueio de bipés: PKM nível 17 ⇒ 15; M249 23 ⇒ 20; Evo-3 33 ⇒ 30
+
+🔴 Nerfs
+• Granadas e MMGL: não causam mais dano em veículos com esteira (só equipamento anti-tanque)
+• Manticore: camuflagem e armadura padrão mais visíveis (win rate pouco acima de 52%)
+
+🟡 Ajustes
+• Small Hammer: Door passa para ele
+• Medium Hammer: Machine Gun Nest e Talon passam para ele
+• Rotação de mapas agora aleatória em todos os servidores
+
+🆕 Novidades
+• Servidores para novatos: só para quem está abaixo do nível 30, com itens de início/meio de temporada
+• Community Servers: bônus de Cash e fila com até 5 níveis de prioridade definidos pelo dono
+
+Foco do time agora é o 1.0; prévia do conteúdo de 2027 prometida.</description>
+</item>
+<item>
 <title>Patch 0.32 — WARDOGS</title>
 <link>https://store.steampowered.com/news/app/1867240/view/679641571029681749</link>
 <guid isPermaLink="false">wardogs-0.32</guid>
