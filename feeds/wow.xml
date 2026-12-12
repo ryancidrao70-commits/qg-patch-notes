@@ -7,6 +7,50 @@
 <language>pt-br</language>
 <!--ITEMS-->
 <item>
+<title>Hotfixes 11/12 — WoW: Forever</title>
+<link>https://news.blizzard.com/en-us/article/24315281/wow-forever-hotfixes-december-11-2026</link>
+<guid isPermaLink="false">wow-2026-12-11-forever</guid>
+<pubDate>Sat, 12 Dec 2026 22:24:00 +0000</pubDate>
+<description>Hotfixes do WoW: Forever com escudos mais fortes no leveling, Anara Chillwind mais fraca e consumíveis de raide mais baratos.
+
+🟢 Buffs
+• Mago: Ice Barrier +20% (ranks 1–2) e +10% (rank 3); Mana Shield +20% (ranks 1–4) e +8% (rank 5); Fire/Frost Ward +30% (ranks 1–3) e +15% (rank 4)
+• Sacerdote: Power Word: Shield +30% (ranks 1–6), +20% (7), +15% (8), +7% (9)
+• Bruxo: Drain Life +20% (ranks 1–4) e +9% (rank 5)
+
+🔴 Nerfs
+• Hyjal Summit – Anara Chillwind: Singularity, Starfall e Lunar Venting −35% de dano (Singularity e Starfall agora resistíveis); Lunar Mark em 5 alvos (era 6), −4% de dano e recarga +7 s; recarga inicial do Starfall +2 s; Lunar Fire com recarga −2 s
+
+🟡 Ajustes
+• Alquimia: elixires de atributo de 30 min agora duram 1 h; Winterfall/Distilled Firewater duram 30 min (era 20)
+• Alquimia: Flask of the Titans, Distilled Wisdom, Supreme Power e Chromatic Resistance pedem 20 ervas (era 30) e 6 do 2º reagente (era 10); vários elixires e poções com menos ervas
+• Encantamento: desencantar itens de raide criados não dá mais Malleable Essence of Nature
+• Damaged Undermine Supply Crate: bem mais materiais (foco em ervas de raide), agora com Dark Rune e Death Lotus; sem Raw Winter Squid, Stonescale Eel, Devilsaur Leather e Huge Emerald
+
+🛠️ Correções importantes
+• Winterspring: removidos 2 inimigos que nasciam na porta do Barrow Deeps</description>
+</item>
+<item>
+<title>Hotfixes 11/12 — World of Warcraft</title>
+<link>https://news.blizzard.com/en-us/article/24315749/hotfixes-december-11-2026</link>
+<guid isPermaLink="false">wow-2026-12-11-retail</guid>
+<pubDate>Sat, 12 Dec 2026 22:24:00 +0000</pubDate>
+<description>Hotfixes focados no Talebound: contos mais fáceis no Normal e correções de chefes.
+
+🟡 Ajustes
+• Talebound – Glass Cannon: agora reduz a Barreira máxima em 50% (antes: 30 fixo)
+• Greenthistle Wood (Normal): Ylska Vilefang com menos Spitterlings/familiares e lobos sem Howl; Granny cria 2 vinhas (era 3) e pausa após Fungal Bloom; Mobog espera mais entre ataques
+• Greywake&#x27;s Expedition (Normal): Zzyg&#x27;th sem Spiral Cyclone e sem Anglers nos reforços; Chathoa usa Gifts from Beyond 3x (era 4) e não usa Spatial Tear durante ele
+• Grove of the Night Court (Normal): Maernok com ataques de pesadelo, barreira Dread e orbes mais fracos; Tilywth invoca menos Faerie Courtiers e Dryads
+• Vários inimigos não aplicam mais controle de grupo no Normal (Noxious Frog/Toad, Mobog, Centurion, Drust Monster, Gnoll Shaman, Dryad)
+
+🛠️ Correções importantes
+• Darkhaven: Witch&#x27;s Coven não reseta mais o encontro de Alexandre Dozsenc na troca de fase
+• Darkhaven: Guard agora bloqueia o controle do Wicked Dive (Vampire Bat) e deixa de bloquear o Massed Push de Konrad
+• Miasma (Ylska) e Void Lash (Faceless Priest) não acertam mais várias vezes seguidas
+• Grove of the Night Court: jogadores não são mais atacados ao entrar na zona</description>
+</item>
+<item>
 <title>Hotfixes 10/12 — WoW: Forever</title>
 <link>https://news.blizzard.com/en-us/article/24315281/wow-forever-hotfixes-december-10-2026</link>
 <guid isPermaLink="false">wow-2026-12-10-forever</guid>
